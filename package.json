@@ -16,13 +16,13 @@
     "postinstall": "bower install"
   },
   "dependencies": {
-    "express": "^4.14.0",
+    "express": "^4.22.0",
     "global": "^4.3.1",
     "grunt-nodemon": "^0.4.2"
   },
   "devDependencies": {
-    "bower": "^1.7.9",
-    "grunt": "^1.0.1",
+    "bower": "^1.8.9",
+    "grunt": "^1.5.3",
     "grunt-angular-file-loader": "^1.2.0",
     "grunt-concurrent": "^2.3.0",
     "grunt-contrib-watch": "^1.0.0",
